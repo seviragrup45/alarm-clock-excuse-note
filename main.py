@@ -10,8 +10,8 @@ MAX_CHARS = 200
 
 ENTRY_TEXT = (
     "Please excuse him: six blind snooze-slaps starting at 6:38 knocked me "
-    "sideways, so I swallowed the 7:32 buzz and kept quiet until 8:41 just "
-    "to hear how high his voice goes."
+    "sideways, so I silenced the seventh buzz and waited; at 8:41 he hit a "
+    "note my speaker isn't rated for."
 )
 
 
